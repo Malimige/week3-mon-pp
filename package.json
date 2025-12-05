@@ -1,0 +1,15 @@
+{
+  "name": "feedback-api",
+  "version": "1.0.0",
+  "description": "A simple Feedback API built with Node.js and Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["feedback", "api", "express", "nodejs"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
